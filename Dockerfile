@@ -1,4 +1,4 @@
-FROM node:24.23.0-alpine
+FROM node:24.24.0-alpine
 
 # Set cache dir for nodejs
 ENV CACHE_DIR="/cache"
