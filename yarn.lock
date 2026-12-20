@@ -388,7 +388,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"cookies@npm:~0.9.1":
+"cookies@npm:~0.9.2":
   version: 0.9.2
   resolution: "cookies@npm:0.9.2"
   dependencies:
@@ -531,7 +531,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"http-errors@npm:^2.0.0":
+"http-errors@npm:^2.0.1":
   version: 2.0.1
   resolution: "http-errors@npm:2.0.1"
   dependencies:
@@ -615,29 +615,29 @@ __metadata:
   languageName: node
   linkType: hard
 
-"koa@npm:3.3.0":
-  version: 3.3.0
-  resolution: "koa@npm:3.3.0"
+"koa@npm:3.3.1":
+  version: 3.3.1
+  resolution: "koa@npm:3.3.1"
   dependencies:
     accepts: "npm:^1.3.8"
     content-disposition: "npm:~1.0.1"
     content-type: "npm:^1.0.5"
-    cookies: "npm:~0.9.1"
+    cookies: "npm:~0.9.2"
     delegates: "npm:^1.0.0"
     destroy: "npm:^1.2.0"
     encodeurl: "npm:^2.0.0"
     escape-html: "npm:^1.0.3"
     fresh: "npm:~0.5.2"
     http-assert: "npm:^1.5.0"
-    http-errors: "npm:^2.0.0"
+    http-errors: "npm:^2.0.1"
     koa-compose: "npm:^4.1.0"
-    mime-types: "npm:^3.0.1"
-    on-finished: "npm:^2.4.1"
+    mime-types: "npm:^3.0.2"
+    on-finished: "npm:^2.4.2"
     parseurl: "npm:^1.3.3"
     statuses: "npm:^2.0.1"
     type-is: "npm:^2.0.1"
     vary: "npm:^1.1.2"
-  checksum: 10c0/0966b461ea8c64fbe72a09ec4c07bc146d120cb0c887ae0db83885d907fcdfd68b59f29e0b60586ee2fd3903cef03f05864aee7b8549a2fd9b635040366e30e8
+  checksum: 10c0/ef55804807f7b8afa4d3e5ae01810f9ebf5780b69163b8e1216b221941d4300b0b5c57a4217c975a5a78d1838a732491810f4f568e1a5201cc355a515d1eab4d
   languageName: node
   linkType: hard
 
@@ -669,7 +669,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"mime-types@npm:^3.0.0, mime-types@npm:^3.0.1":
+"mime-types@npm:^3.0.0, mime-types@npm:^3.0.2":
   version: 3.0.2
   resolution: "mime-types@npm:3.0.2"
   dependencies:
@@ -708,7 +708,7 @@ __metadata:
   languageName: node
   linkType: hard
 
-"on-finished@npm:^2.4.1":
+"on-finished@npm:^2.4.2":
   version: 2.4.2
   resolution: "on-finished@npm:2.4.2"
   dependencies:
@@ -762,7 +762,7 @@ __metadata:
     got: "npm:14.6.6"
     hpagent: "npm:1.2.0"
     keyv-lru: "npm:3.0.4"
-    koa: "npm:3.3.0"
+    koa: "npm:3.3.1"
   languageName: unknown
   linkType: soft
 
